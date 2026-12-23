@@ -375,6 +375,7 @@
         "title": { "en": "Speaker", "ms": "Penceramah" },
         "description": { "en": "Sharing GovTech lessons with officers, auditors and state governments.", "ms": "Berkongsi pengalaman GovTech bersama pegawai, juruaudit dan kerajaan negeri." },
         "points": [
+          { "year": "2026", "en": "FTSM SOFTAM Alumni Inspiration Programme (UKM)", "ms": "Penceramah Prograi Tuai Inspirasi Alumni SOFTAM, FTSM (UKM)" },
           { "year": "2024", "en": "Emerging Technology 2024 Symposium (INTAN)", "ms": "Simposium Teknologi Baru Muncul 2024 (INTAN)" },
           { "year": "2024", "en": "Presenter, Public Service Innovation Conference (INTAN)", "ms": "Pembentang, Persidangan Inovasi Perkhidmatan Awam (INTAN)" },
           { "year": "2024", "en": "Public Sector Auditor Conference (MOF)", "ms": "Persidangan Juruaudit Sektor Awam (MOF)" },
