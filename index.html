@@ -1,191 +1,275 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Mortgage Calculator</title>
   <meta charset="utf-8">
-  <meta name="description" content="Mortgage Calculator">
-  <meta name="author" content="Mohamed Hairul Bin Othman">
-  <meta name="generator" content="slidify" />
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta http-equiv="X-UA-Compatible" content="chrome=1">
-  <link rel="stylesheet" href="libraries/frameworks/io2012/css/default.css" media="all" >
-  <link rel="stylesheet" href="libraries/frameworks/io2012/css/phone.css" 
-    media="only screen and (max-device-width: 480px)" >
-  <link rel="stylesheet" href="libraries/frameworks/io2012/css/slidify.css" >
-  <link rel="stylesheet" href="libraries/highlighters/highlight.js/css/tomorrow.css" />
-  <base target="_blank"> <!-- This amazingness opens all links in a new tab. -->  <link rel=stylesheet href="./assets/css/ribbons.css"></link>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- <title>TDHAIO</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#2563EB"> -->
 
-  
-  <!-- Grab CDN jQuery, fall back to local if offline -->
-  <script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.min.js"></script>
-  <script>window.jQuery || document.write('<script src="libraries/widgets/quiz/js/jquery.js"><\/script>')</script> 
-  <script data-main="libraries/frameworks/io2012/js/slides" 
-    src="libraries/frameworks/io2012/js/require-1.0.8.min.js">
+  <title>Ts. Dr. Hairul Othman | Digital Government &amp; Emerging Tech</title>
+  <meta name="description" content="Personal website of Ts. Dr. Mohamed Hairul Othman: Professional Technologist, Ministry of Digital Malaysia. National initiatives in AI, Quantum, Blockchain, Digital Transformation & Service Design.">
+  <meta name="author" content="Ts. Dr. Mohamed Hairul bin Othman">
+  <meta name="theme-color" content="#2563EB">
+
+  <!-- ===== Link preview (WhatsApp, Telegram, LinkedIn, Facebook, X) =====
+       Replace https://YOUR-SITE-URL/ with your real website address (keep the trailing /).
+       og:image and og:url MUST be full https:// links, or the preview image won't show. -->
+  <link rel="canonical" href="https://tdho.hyrole.workers.dev/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ts. Dr. Hairul Othman">
+  <meta property="og:title" content="Ts. Dr. Hairul Othman | Digital Government &amp; Emerging Tech">
+  <meta property="og:description" content="Professional Technologist, Ministry of Digital Malaysia. National initiatives in AI, Quantum, Blockchain, Digital Transformation & Service Design.">
+  <meta property="og:url" content="https://tdho.hyrole.workers.dev/">
+  <meta property="og:image" content="https://tdho.hyrole.workers.dev/assets/img/profile.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ts. Dr. Hairul Othman, Professional Technologist, Ministry of Digital Malaysia">
+  <meta property="og:locale" content="en_MY">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="profile:first_name" content="Mohamed Hairul">
+  <meta property="profile:last_name" content="Othman">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ts. Dr. Hairul Othman | Digital Government &amp; Emerging Tech">
+  <meta name="twitter:description" content="Professional Technologist, Ministry of Digital Malaysia. National initiatives in AI, Quantum, Blockchain, Digital Transformation & Service Design">
+  <meta name="twitter:image" content="https://tdho.hyrole.workers.dev/assets/img/profile.jpg">
+  <meta name="twitter:image:alt" content="Ts. Dr. Hairul Othman, Professional Technologist, Ministry of Digital Malaysia">
+  <link rel="apple-touch-icon" href="assets/img/profile.jpg">
+  <!-- End Preview -->
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply saved theme before paint to avoid flashing
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  
-  
-
 </head>
-<body style="opacity: 0">
-  <slides class="layout-widescreen">
-    
-    <!-- LOGO SLIDE -->
-        <slide class="title-slide segue nobackground">
-  <hgroup class="auto-fadein">
-    <h1>Mortgage Calculator</h1>
-    <h2>A simple calculator to estimate your housing loan amount</h2>
-    <p>Mohamed Hairul Bin Othman<br/></p>
-  </hgroup>
-  <article></article>  
-</slide>
-    
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- SLIDES -->
-    <slide class="" id="slide-1" style="background:;">
-  <hgroup>
-    <h2>Introduction</h2>
-  </hgroup>
-  <article data-timings="">
-    <p><strong>Mortgage</strong> is a loan to finance the purchase of real property. It is used by purchasers of to raise funds to buy real estate like a house, apartment, or shoplot; or by existing property owners to raise funds for any purpose while putting a lien on the property being mortgage (Source: <a href="https://en.wikipedia.org/wiki/Mortgage_loan">Wikipedia: Mortgage Loan</a>).</p>
-
-<p>A mortgage is actually made up of several parts - the collateral you used to secure the loan, your principal and interest payments, taxes and insurance.  </p>
-
-<p>In this assingment, I will demonstrate a simple calculator to calculate <em>total repayment</em>, <em>total interest</em> and <em>monthly payments</em> based on the <em>loan amount</em> and estimated current <em>interest rate</em> as well as <em>mortgage term in years</em>.</p>
-
-<p>Details and source codes related to this assingment can be retrieved from my <a href="https://github.com/hyrole/Coursera-Data-Products">GitHub</a>.</p>
-
-  </article>
-  <!-- Presenter Notes -->
-</slide>
-
-<slide class="" id="slide-2" style="background:;">
-  <hgroup>
-    <h2>Screen Interface</h2>
-  </hgroup>
-  <article data-timings="">
-    <p>There are two main parts presented on the UI screen:</p>
-
-<ul>
-<li>sidebarPanel consist of user input screen on the left screen side.</li>
-<li>mainPanel consist of tabsetPanel to show the calculated output/results by using tabsetPanel on the right screen side. </li>
-</ul>
-
-<p>Let&#39;s look at the interface..</p>
-
-<p><img src="https://raw.githubusercontent.com/hyrole/Coursera-Data-Products/master/images/screen_ui.JPG" alt="&#39;Gauss&#39;"></p>
-
-  </article>
-  <!-- Presenter Notes -->
-</slide>
-
-<slide class="" id="slide-3" style="background:;">
-  <hgroup>
-    <h2>Screen operations (ui.R)</h2>
-  </hgroup>
-  <article data-timings="">
-    <h3>Getting the input</h3>
-
-<p>I&#39;m using Numeric Input, Date Input, Slider and Action Button widgets to gather information from user. Below are the codes for getting input from the screen:</p>
-
-<pre><code class="r">numericInput(inputId=&quot;mgAmount&quot;, label=&quot;Mortgage Amount ($)&quot;, value= 450000,min=0),
-numericInput(inputId=&quot;mgYears&quot;, label=&quot;Mortgage term in years&quot;, value= 15,min=0),
-numericInput(inputId=&quot;mgInterest&quot;, label=&quot;Interest rate per year (%)&quot;, value= 5,min=0),
-dateInput(&quot;mgStartDate&quot;, label = &quot;Mortgage start date&quot;, value = &quot;2016-03-01&quot;),    
-actionButton(&quot;btnCalculate&quot;, &quot;Calculate&quot;)
-</code></pre>
-
-<h3>Showing the result</h3>
-
-<p>Below is an example of source code used to display the output/result:</p>
-
-<pre><code class="r">h5(&#39;Total repayment ($)&#39;),
-verbatimTextOutput(&quot;TotalRepayment&quot;)
-</code></pre>
-
-  </article>
-  <!-- Presenter Notes -->
-</slide>
-
-<slide class="" id="slide-4" style="background:;">
-  <hgroup>
-    <h2>Processing the output (server.R)</h2>
-  </hgroup>
-  <article data-timings="">
-    <p>Some input variables must be converted to numeric datatype for mathematical operations. I&#39;m using reactive function to make reusable variables. </p>
-
-<pre><code class="r">amount &lt;- reactive({as.numeric(input$mgAmount)})
-interest &lt;- reactive({as.numeric(input$mgInterest)})
-years &lt;- reactive({as.numeric(input$mgYears)})
-startdate &lt;- renderPrint({input$mgStartDate})  
-</code></pre>
-
-<p>Because of there are few similar operations involved in this calculation, I&#39;ve decided to use function. Below are the functions (please refer to server.R for more details):</p>
-
-<pre><code class="r">CalculateTotalInterest&lt;-function(getAmount, getInterest, getYears) { ... }
-CalculateTotalRepayment&lt;-function(getTotalInterest, getAmount) { ... }
-CalculateMonthlyPayment&lt;-function(getTotalInterest, getYears) { ... }
-CalculateEndDate&lt;-function(getStartDate, getYears) { ... }
-</code></pre>
-
-  </article>
-  <!-- Presenter Notes -->
-</slide>
-
-    <slide class="backdrop"></slide>
-  </slides>
-  <div class="pagination pagination-small" id='io2012-ptoc' style="display:none;">
-    <ul>
-      <li>
-      <a href="#" target="_self" rel='tooltip' 
-        data-slide=1 title='Introduction'>
-         1
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <!-- <span class="brand__mark" data-bind="initials">H</span> -->
+        <span class="brand__name" data-bind="callname">TDHO</span>
       </a>
-    </li>
-    <li>
-      <a href="#" target="_self" rel='tooltip' 
-        data-slide=2 title='Screen Interface'>
-         2
-      </a>
-    </li>
-    <li>
-      <a href="#" target="_self" rel='tooltip' 
-        data-slide=3 title='Screen operations (ui.R)'>
-         3
-      </a>
-    </li>
-    <li>
-      <a href="#" target="_self" rel='tooltip' 
-        data-slide=4 title='Processing the output (server.R)'>
-         4
-      </a>
-    </li>
-  </ul>
-  </div>  <!--[if IE]>
-    <script 
-      src="http://ajax.googleapis.com/ajax/libs/chrome-frame/1/CFInstall.min.js">  
-    </script>
-    <script>CFInstall.check({mode: 'overlay'});</script>
-  <![endif]-->
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about" data-ui="nav.about"></a>
+        <a href="#education" data-ui="nav.education"></a>
+        <a href="#career" data-ui="nav.career"></a>
+        <a href="#achievements" data-ui="nav.achievements"></a>
+        <a href="#contributions" data-ui="nav.contributions"></a>
+        <a href="#ideas" data-ui="nav.ideas"></a>
+        <a href="#contact" data-ui="nav.contact" class="nav__cta"></a>
+      </nav>
+      <div class="nav__tools">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ms">BM</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"></button>
+        <button type="button" class="icon-btn nav__burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="hero__greet" data-bind="greeting"></p>
+          <h1 class="hero__name"><span class="hero__honor" data-bind="honorific"></span> <span data-bind="name"></span></h1>
+          <p class="hero__title" data-bind="title"></p>
+          <p class="hero__org"><span data-icon="building"></span><span data-bind="organisation"></span></p>
+          <p class="hero__tagline" data-bind="tagline"></p>
+          <div class="hero__cta">
+            <a href="#ask" class="btn btn--primary"><span data-icon="chat"></span><span data-ui="hero.ctaPrimary"></span></a>
+            <button type="button" class="btn btn--ghost js-vcf"><span data-icon="download"></span><span data-ui="hero.ctaSecondary"></span></button>
+          </div>
+          <div class="hero__social" id="heroSocial"></div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="hero__photo">
+            <img id="profilePhoto" src="" alt="">
+          </div>
+          <div class="hero__badges" id="heroBadges"></div>
+        </div>
+      </div>
+      <div class="container">
+        <dl class="stats reveal" id="stats"></dl>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.about.eyebrow"></p>
+          <h2 data-ui="sections.about.title"></h2>
+        </header>
+        <div class="about__grid">
+          <div class="about__text reveal" id="aboutText"></div>
+          <aside class="card about__facts reveal">
+            <h3 data-ui="sections.about.factsTitle"></h3>
+            <ul class="facts" id="facts"></ul>
+          </aside>
+        </div>
+        <div class="about__expertise reveal">
+          <h3 data-ui="sections.about.expertiseTitle"></h3>
+          <ul class="chips" id="expertise"></ul>
+          <div id="techWrap" class="tech">
+            <h3 id="techTitle"></h3>
+            <ul class="chips chips--mono" id="techStack"></ul>
+          </div>
+        </div>
+        <!-- <figure class="banner reveal"><img id="aboutImage" src="" alt="" loading="lazy"></figure> -->
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section--muted" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.education.eyebrow"></p>
+          <h2 data-ui="sections.education.title"></h2>
+        </header>
+        <div class="edu__grid">
+          <figure class="edu__photo reveal"><img id="eduImage" src="" alt="" loading="lazy"></figure>
+          <ol class="timeline reveal" id="eduList"></ol>
+        </div>
+        <div class="card certs reveal">
+          <h3 data-ui="sections.education.certTitle"></h3>
+          <ul class="checklist" id="certs"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section class="section" id="career">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.career.eyebrow"></p>
+          <h2 data-ui="sections.career.title"></h2>
+        </header>
+        <h3 class="sub reveal" data-ui="sections.career.initiativesTitle"></h3>
+        <div class="projects" id="projects"></div>
+        <div class="career__grid">
+          <div class="reveal">
+            <h3 class="sub" data-ui="sections.career.positionsTitle"></h3>
+            <ol class="timeline" id="positions"></ol>
+          </div>
+          <div class="card reveal">
+            <h3 data-ui="sections.career.respTitle"></h3>
+            <ul class="checklist" id="responsibilities"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section section--muted" id="achievements">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.achievements.eyebrow"></p>
+          <h2 data-ui="sections.achievements.title"></h2>
+        </header>
+        <div class="awards" id="awards"></div>
+        <div class="card awards-more reveal" id="awardsMoreWrap">
+          <h3 data-ui="sections.achievements.moreTitle"></h3>
+          <ul class="yearlist" id="awardsMore"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTRIBUTIONS -->
+    <section class="section" id="contributions">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.contributions.eyebrow"></p>
+          <h2 data-ui="sections.contributions.title"></h2>
+        </header>
+        <figure class="banner banner--short reveal"><img id="contribImage" src="" alt="" loading="lazy"></figure>
+        <div class="contrib" id="contrib"></div>
+      </div>
+    </section>
+
+    <!-- IDEAS -->
+    <section class="section section--muted" id="ideas">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.ideas.eyebrow"></p>
+          <h2 data-ui="sections.ideas.title"></h2>
+          <p class="section__intro" data-ui="sections.ideas.intro"></p>
+        </header>
+        <div class="tabs reveal" id="ideaTabs" role="tablist"></div>
+        <ul class="ideas reveal" id="ideaList"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ui="sections.contact.eyebrow"></p>
+          <h2 data-ui="sections.contact.title"></h2>
+          <p class="section__intro" data-ui="sections.contact.intro"></p>
+        </header>
+        <div class="contact__grid">
+          <div class="card contact__card reveal">
+            <ul class="contact__list" id="contactList"></ul>
+            <div class="qr">
+              <div class="qr__code" id="qrcode" aria-label="QR code"></div>
+              <div class="qr__text">
+                <strong data-ui="contact.scanTitle"></strong>
+                <span data-ui="contact.scanHint"></span>
+                <div class="qr__actions">
+                  <button type="button" class="btn btn--primary btn--sm js-vcf"><span data-icon="download"></span><span data-ui="contact.downloadVcf"></span></button>
+                  <button type="button" class="btn btn--ghost btn--sm" id="qrDownload"><span data-icon="qr"></span><span data-ui="contact.downloadQr"></span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card ask reveal" id="ask" novalidate>
+            <div class="ask__head">
+              <span class="ask__icon" data-icon="whatsapp"></span>
+              <div>
+                <h3 data-ui="form.title"></h3>
+                <p data-ui="form.subtitle"></p>
+              </div>
+            </div>
+            <label class="field"><span data-ui="form.name"></span><input name="name" type="text" autocomplete="name" required></label>
+            <label class="field"><span data-ui="form.organisation"></span><input name="org" type="text" autocomplete="organization"></label>
+            <label class="field"><span data-ui="form.topic"></span><select name="topic" id="topicSelect"></select></label>
+            <label class="field"><span data-ui="form.message"></span><textarea name="message" rows="4" required></textarea></label>
+            <p class="ask__error" id="askError" role="alert" hidden></p>
+            <button type="submit" class="btn btn--wa"><span data-icon="whatsapp"></span><span data-ui="form.submit"></span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> <span data-bind="fullName"></span>. <span data-ui="footer.note"></span></p>
+      <a href="#top" class="footer__top"><span data-ui="footer.top"></span> ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="icon-btn lightbox__close" aria-label="Close" data-icon="close"></button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/vendor/qrcode.min.js"></script>
+  <script src="js/app.js"></script>
 </body>
-  <!-- Load Javascripts for Widgets -->
-  
-  <!-- MathJax: Fall back to local if CDN offline but local image fonts are not supported (saves >100MB) -->
-  <script type="text/x-mathjax-config">
-    MathJax.Hub.Config({
-      tex2jax: {
-        inlineMath: [['$','$'], ['\\(','\\)']],
-        processEscapes: true
-      }
-    });
-  </script>
-  <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/2.0-latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
-  <!-- <script src="https://c328740.ssl.cf1.rackcdn.com/mathjax/2.0-latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-  </script> -->
-  <script>window.MathJax || document.write('<script type="text/x-mathjax-config">MathJax.Hub.Config({"HTML-CSS":{imageFont:null}});<\/script><script src="libraries/widgets/mathjax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"><\/script>')
-</script>
-<!-- LOAD HIGHLIGHTER JS FILES -->
-  <script src="libraries/highlighters/highlight.js/highlight.pack.js"></script>
-  <script>hljs.initHighlightingOnLoad();</script>
-  <!-- DONE LOADING HIGHLIGHTER JS FILES -->
-   
-  </html>
+</html>

@@ -1,0 +1,515 @@
+{
+  "_README": "Edit this file to update your website. Every text that has 'en' and 'ms' is shown in English or Bahasa Melayu depending on the language toggle. Images go in assets/img/. Anything still marked SAMPLE / SAMPEL is a placeholder.",
+
+  "site": {
+    "title": { "en": "Ts. Dr. Hairul Othman | Digital Government & Emerging Tech", "ms": "Ts. Dr. Hairul Othman | Kerajaan Digital & Teknologi Baru Muncul" },
+    "description": { "en": "Personal website of Ts. Dr. Mohamed Hairul Othman: digital government, AI, quantum, blockchain and service design for Malaysia's public sector.", "ms": "Laman web peribadi Ts. Dr. Mohamed Hairul Othman: kerajaan digital, AI, kuantum, blockchain dan reka bentuk perkhidmatan untuk sektor awam Malaysia." },
+    "defaultLanguage": "en"
+  },
+
+  "profile": {
+    "honorific": "Ts. Dr.",
+    "name": "Hairul Othman",
+    "callname": "TDHAIO",
+    "fullName": "Ts. Dr. Mohamed Hairul bin Othman",
+    "vcardName": { "first": "Mohamed Hairul", "last": "Othman", "prefix": "Ts. Dr." },
+    "initials": "TDHAIO",
+    "photo": "assets/img/profile.jpg",
+    "title": { "en": "Professional Technologist", "ms": "Teknologis Profesional" },
+    "organisation": { "en": "Ministry of Digital Malaysia", "ms": "Kementerian Digital Malaysia" },
+    "location": { "en": "Putrajaya, Malaysia", "ms": "Putrajaya, Malaysia" },
+    "greeting": { "en": "Hi there, I'm", "ms": "Assalamualaikum, saya" },
+    "tagline": {
+      "en": "20 years of exploring digital tech ideas into things government actually uses: from Treasury portals back in 2005 to national policies on AI, quantum and blockchain today.",
+      "ms": "20 tahun meneroka idea teknologi digital kepada sesuatu yang bermanfaat digunakan kerajaan: daripada portal Perbendaharaan pada 2005 hingga dasar nasional AI, kuantum dan blockchain hari ini."
+    },
+    "badges": [
+      { "en": "AI & LLM", "ms": "AI & LLM" },
+      { "en": "Quantum", "ms": "Kuantum" },
+      { "en": "Blockchain", "ms": "Blockchain" }
+    ],
+    "stats": [
+      { "value": "20+", "label": { "en": "Years in public service", "ms": "Tahun dalam perkhidmatan awam" } },
+      { "value": "12", "label": { "en": "National initiatives led", "ms": "Inisiatif nasional diterajui" } },
+      { "value": "15+", "label": { "en": "Task forces & committees", "ms": "Pasukan petugas & jawatankuasa" } },
+      { "value": "20+", "label": { "en": "Cabinet papers, policies & publications", "ms": "Kertas Kabinet, dasar & penerbitan" } }
+    ]
+  },
+
+  "contact": {
+    "email": "hairul@digital.gov.my",
+    "emailPersonal": "mhairul.othman@gmail.com",
+    "phone": "+6019-240 4181",
+    "whatsapp": "60192404181",
+    "_whatsappNote": "WhatsApp number in international format, digits only, no + or spaces. The Ask Me form sends messages here.",
+    "office": { "en": "Ministry of Digital, Putrajaya, Malaysia", "ms": "Kementerian Digital, Putrajaya, Malaysia" },
+    "website": "",
+    "socials": [
+      { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ts-dr-mohamed-hairul-othman-97241125/" }
+    ]
+  },
+
+  "about": {
+    "image": "assets/img/kl-skyline.jpg",
+    "paragraphs": {
+      "en": [
+        "Hey! I'm Hairul, a public servant and a coder at heart. I started out in 2005 at the Ministry of Finance building web portals (MyProcurement and the Budget portals, among others) and somehow never stopped tinkering with how government works online.",
+        "Along the way I picked up a Master's and a PhD at UKM, both on one big question: how do we get government systems to actually talk to each other? Today at the Ministry of Digital I get to chase that question at national scale: a Malaysian Large Language Model, quantum readiness, blockchain-as-a-service, GovTech, and the Malaysia Design System (MyDS).",
+        "Off the clock, I'm Deputy President of PERJASA (the Public Sector System Analyst Association), I've trained hundreds of officers in programming, and I've chaired my neighbourhood surau. Want to collaborate, invite me to speak, or just talk tech over teh tarik? Scroll down and say hi!"
+      ],
+      "ms": [
+        "Assalamualaikum! Saya Hairul, penjawat awam yang juga 'coder' di hati. Saya bermula pada 2005 di Kementerian Kewangan membina portal web (antaranya MyProcurement dan portal Bajet) dan sejak itu tak pernah berhenti 'mengutak-atik' cara kerajaan beroperasi secara dalam talian.",
+        "Sepanjang perjalanan, saya menamatkan Sarjana dan PhD di UKM, kedua-duanya tentang satu soalan besar: bagaimana sistem kerajaan boleh benar-benar 'berbual' antara satu sama lain? Hari ini di Kementerian Digital, saya mengejar soalan itu pada skala nasional: Model Bahasa Besar Malaysia, kesediaan kuantum, blockchain-sebagai-perkhidmatan, GovTech dan Malaysia Design System (MyDS).",
+        "Di luar waktu kerja, saya Timbalan Presiden PERJASA (Persatuan Penganalisis Sistem Sektor Awam), pernah melatih ratusan pegawai dalam pengaturcaraan, dan pernah menjadi pengerusi surau kejiranan. Nak berkolaborasi, jemput berceramah, atau sekadar bersembang teknologi sambil minum teh tarik? Skrol ke bawah dan tegurlah!"
+      ]
+    },
+    "quickFacts": [
+      { "icon": "briefcase", "label": { "en": "Currently", "ms": "Kini" }, "value": { "en": "Ministry of Digital Malaysia", "ms": "Kementerian Digital Malaysia" } },
+      { "icon": "badge", "label": { "en": "Professional", "ms": "Profesional" }, "value": { "en": "Professional Technologist (Ts.), MBOT", "ms": "Teknologis Profesional (Ts.), MBOT" } },
+      { "icon": "users", "label": { "en": "Community", "ms": "Komuniti" }, "value": { "en": "Deputy President, PERJASA", "ms": "Timbalan Presiden, PERJASA" } },
+      { "icon": "language", "label": { "en": "Languages", "ms": "Bahasa" }, "value": { "en": "Malay, English", "ms": "Bahasa Melayu, Inggeris" } },
+      { "icon": "spark", "label": { "en": "Into", "ms": "Minat" }, "value": { "en": "AI, Quantum, Blockchain, GovTech", "ms": "AI, Kuantum, Blockchain, GovTech" } }
+    ],
+    "expertise": [
+      { "en": "Digital Government Strategy & Policy", "ms": "Strategi & Dasar Kerajaan Digital" },
+      { "en": "AI & Large Language Models", "ms": "AI & Model Bahasa Besar" },
+      { "en": "Quantum Technology & PQC", "ms": "Teknologi Kuantum & PQC" },
+      { "en": "Blockchain & BaaS", "ms": "Blockchain & BaaS" },
+      { "en": "Cloud Computing Policy", "ms": "Dasar Pengkomputeran Awan" },
+      { "en": "Service Design & UX Standards", "ms": "Reka Bentuk Perkhidmatan & Piawaian UX" },
+      { "en": "Whole-of-Government", "ms": "Keseluruhan Kerajaan" },
+      { "en": "GovTech Ecosystems", "ms": "Ekosistem GovTech" },
+      { "en": "Cabinet Paper Drafting", "ms": "Penyediaan Kertas Kabinet" },
+      { "en": "Tender & Technical Specifications", "ms": "Tender & Spesifikasi Teknikal" }
+    ],
+    "techStackTitle": { "en": "Hands-on tech (yes, I still code)", "ms": "Teknologi yang saya guna (ya, masih menulis kod)" },
+    "techStack": ["Java", "NodeJs", "Laravel", "Android", "MySQL", "PostgreSQL", "Data Science", "DevOps", "Big Data", "LLM", "Quantum", "Blockchain"]
+  },
+
+  "education": {
+    "image": "assets/img/graduation.jpg",
+    "items": [
+      {
+        "period": "2021",
+        "degree": { "en": "PhD (Strategic & Information Technology)", "ms": "PhD (Strategik & Teknologi Maklumat)" },
+        "institution": { "en": "Universiti Kebangsaan Malaysia (UKM)", "ms": "Universiti Kebangsaan Malaysia (UKM)" },
+        "note": { "en": "Thesis: An Integrated Framework for Electronic Government Services Collaboration Strategy through Whole of Government Approach.", "ms": "Tesis: Kerangka Bersepadu bagi Strategi Kolaborasi Perkhidmatan Kerajaan Elektronik melalui Pendekatan Keseluruhan Kerajaan." }
+      },
+      {
+        "period": "2014",
+        "degree": { "en": "Master of Management Information System", "ms": "Sarjana Sistem Maklumat Pengurusan" },
+        "institution": { "en": "Universiti Kebangsaan Malaysia (UKM)", "ms": "Universiti Kebangsaan Malaysia (UKM)" },
+        "note": { "en": "Thesis: E-Government Systems Interoperability Framework.", "ms": "Tesis: Kerangka Saling Kendali Sistem Kerajaan Elektronik." }
+      },
+      {
+        "period": "2003",
+        "degree": { "en": "Bachelor of Computer Science (Network & Communication)", "ms": "Ijazah Sarjana Muda Sains Komputer (Rangkaian & Komunikasi)" },
+        "institution": { "en": "Universiti Teknologi Malaysia (UTM)", "ms": "Universiti Teknologi Malaysia (UTM)" }
+      },
+      {
+        "period": "2001",
+        "degree": { "en": "Diploma in Computer Science (Multimedia)", "ms": "Diploma Sains Komputer (Multimedia)" },
+        "institution": { "en": "Universiti Teknologi Malaysia (UTM)", "ms": "Universiti Teknologi Malaysia (UTM)" }
+      }
+    ],
+    "certifications": [
+      { "en": "Professional Technologist (Ts.), MBOT · 2019–2025", "ms": "Teknologis Profesional (Ts.), MBOT · 2019–2025" },
+      { "en": "Certified Blockchain Expert (CBE) · 2023", "ms": "Certified Blockchain Expert (CBE) · 2023" },
+      { "en": "Alibaba Cloud Associate (ACA) · 2023", "ms": "Alibaba Cloud Associate (ACA) · 2023" },
+      { "en": "Certified Data Centre Professional (CDCP) · 2021", "ms": "Certified Data Centre Professional (CDCP) · 2021" },
+      { "en": "Data Science Specialization, Johns Hopkins University · 2016", "ms": "Data Science Specialization, Johns Hopkins University · 2016" }
+    ]
+  },
+
+  "career": {
+    "positions": [
+      {
+        "period": { "en": "2024 – Present", "ms": "2024 – Kini" },
+        "title": { "en": "Principal Assistant Secretary", "ms": "Ketua Penolong Setiausaha" },
+        "organisation": { "en": "Ministry of Digital Malaysia", "ms": "Kementerian Digital Malaysia" },
+        "summary": { "en": "Leading national emerging technology agendas: LLM, quantum, blockchain, GovTech and digital service design.", "ms": "Menerajui agenda teknologi baru muncul nasional: LLM, kuantum, blockchain, GovTech dan reka bentuk perkhidmatan digital." }
+      },
+      {
+        "period": { "en": "2020 – 2024", "ms": "2020 – 2024" },
+        "title": { "en": "ICT Consultancy Division", "ms": "Bahagian Perundingan ICT" },
+        "organisation": { "en": "National Digital Department (JDN), formerly MAMPU", "ms": "Jabatan Digital Negara (JDN), dahulunya MAMPU" },
+        "summary": { "en": "Led the Digital Service Design Standard, Public Sector Cloud Computing Policy, Public Sector Blockchain and the GoChat messaging platform. Sat on the SuperApp Nasional, Cloud Evaluation and Blockchain Technical committees.", "ms": "Menerajui Piawaian Reka Bentuk Perkhidmatan Digital, Dasar Pengkomputeran Awan Sektor Awam, Blockchain Sektor Awam dan platform pesanan GoChat. Ahli Jawatankuasa Teknikal SuperApp Nasional, Penilaian Awan dan Blockchain." }
+      },
+      {
+        "period": { "en": "2016 – 2020", "ms": "2016 – 2020" },
+        "title": { "en": "PhD Researcher", "ms": "Penyelidik PhD" },
+        "organisation": { "en": "Universiti Kebangsaan Malaysia (UKM)", "ms": "Universiti Kebangsaan Malaysia (UKM)" },
+        "summary": { "en": "Researched whole-of-government e-service collaboration; published in Jurnal Pengurusan UKM, IJAST and MYSEC.", "ms": "Menyelidik kolaborasi e-perkhidmatan keseluruhan kerajaan; diterbitkan dalam Jurnal Pengurusan UKM, IJAST dan MYSEC." }
+      },
+      {
+        "period": { "en": "2016", "ms": "2016" },
+        "title": { "en": "Government Online Services Standard", "ms": "Piawaian Perkhidmatan Dalam Talian Kerajaan" },
+        "organisation": { "en": "Office of the Chief Secretary to the Government (KSN), Prime Minister's Department", "ms": "Pejabat Ketua Setiausaha Negara (KSN), Jabatan Perdana Menteri" },
+        "summary": { "en": "Drafted the GOS Standard, benchmarked against the UK, Korea and Australia, and planned the GOS Dashboard & Analytics platform.", "ms": "Merangka Piawaian GOS dengan penanda aras UK, Korea dan Australia, serta merancang Platform Papan Pemuka & Analitik GOS." }
+      },
+      {
+        "period": { "en": "2014 – 2016", "ms": "2014 – 2016" },
+        "title": { "en": "System Development", "ms": "Pembangunan Sistem" },
+        "organisation": { "en": "Department of Statistics Malaysia · MDEC Immersion Programme", "ms": "Jabatan Perangkaan Malaysia · Program Immersion MDEC" },
+        "summary": { "en": "Built the E-Survey module and SSE middleware for NEWSS (DOSM), and the Jejak Asnaf mobile app for MAIWP and JAWHAR.", "ms": "Membangunkan modul E-Survey dan perisian tengah SSE untuk NEWSS (DOSM), serta aplikasi mudah alih Jejak Asnaf untuk MAIWP dan JAWHAR." }
+      },
+      {
+        "period": { "en": "2005 – 2011", "ms": "2005 – 2011" },
+        "title": { "en": "System Development", "ms": "Pembangunan Sistem" },
+        "organisation": { "en": "Ministry of Finance Malaysia", "ms": "Kementerian Kewangan Malaysia" },
+        "summary": { "en": "Built the Treasury portals (Economic Stimulus Package, MyResults, MyProcurement, Budget 2010 & 2011) and MARRIS Online. 1st place, 5-star MGWPA 2009; 2nd place, MOF Innovation Award 2010.", "ms": "Membangunkan portal Perbendaharaan (Pakej Rangsangan Ekonomi, MyResults, MyProcurement, Bajet 2010 & 2011) dan MARRIS Online. Tempat pertama, 5 bintang MGWPA 2009; tempat kedua, Anugerah Inovasi MOF 2010." }
+      }
+    ],
+    "initiatives": [
+      {
+        "role": { "en": "Project Lead", "ms": "Ketua Projek" },
+        "name": { "en": "National Blockchain Policy", "ms": "Dasar Blockchain Negara" },
+        "description": { "en": "Setting the national direction for trusted, responsible blockchain adoption across government and industry.", "ms": "Menetapkan hala tuju nasional bagi penerimagunaan blockchain yang dipercayai dan bertanggungjawab merentas kerajaan dan industri." },
+        "image": "assets/img/blockchain.jpg",
+        "year": "2025",
+        "tags": ["Policy", "Blockchain"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Project Lead", "ms": "Ketua Projek" },
+        "name": { "en": "National Quantum Technology Policy", "ms": "Dasar Teknologi Kuantum Negara" },
+        "description": { "en": "R&D on quantum services (Quantum-as-a-Service and on-premise models) leading to the national quantum policy paper.", "ms": "Penyelidikan & pembangunan perkhidmatan kuantum (Quantum-as-a-Service dan model on-premise) yang membawa kepada kertas dasar kuantum negara." },
+        "image": "assets/img/quantum.jpg",
+        "year": "2025",
+        "tags": ["Policy", "Quantum", "QaaS"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Project Lead", "ms": "Ketua Projek" },
+        "name": { "en": "National Large Language Model (NLLM)", "ms": "Model Bahasa Besar Kebangsaan (NLLM)" },
+        "description": { "en": "Led proof-of-concept and proof-of-delivery for a localised Malaysian LLM at PDSA using MyGCC datasets, resulting in a Cabinet paper.", "ms": "Menerajui pengujian konsep dan bukti penyampaian bagi LLM tempatan Malaysia di PDSA menggunakan set data MyGCC, menghasilkan Kertas Kabinet." },
+        "image": "assets/img/ai.jpg",
+        "year": "2024",
+        "tags": ["AI", "LLM", "Cabinet Paper"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Founder", "ms": "Pengasas" },
+        "name": { "en": "Malaysia Design System (MyDS)", "ms": "Malaysia Design System (MyDS)" },
+        "description": { "en": "Grew out of the Digital Service Design Standard: an open design system giving government websites and apps a consistent, accessible look and feel.", "ms": "Lahir daripada Piawaian Reka Bentuk Perkhidmatan Digital: sistem reka bentuk terbuka yang memberikan laman web dan aplikasi kerajaan rupa yang konsisten dan mudah diakses." },
+        "image": "assets/img/design-workshop.jpg",
+        "year": "2024",
+        "tags": ["UX", "Open Source", "Standard"],
+        "link": "https://design.digital.gov.my"
+      },
+      {
+        "role": { "en": "Founder", "ms": "Pengasas" },
+        "name": { "en": "Public Sector Blockchain Platform (BaaS)", "ms": "Platform Blockchain Sektor Awam (BaaS)" },
+        "description": { "en": "From a private public-sector blockchain network to Blockchain-as-a-Service: specs, tender and delivery, so agencies don't start from zero.", "ms": "Daripada rangkaian blockchain persendirian sektor awam kepada Blockchain-sebagai-Perkhidmatan: spesifikasi, tender dan pelaksanaan, supaya agensi tak perlu bermula dari kosong." },
+        "image": "assets/img/digital-earth.jpg",
+        "year": "2025",
+        "tags": ["Platform", "BaaS", "Shared Service"],
+        "link": "https://mygovbc.jdn.gov.my/"
+      },
+      {
+        "role": { "en": "Founder", "ms": "Pengasas" },
+        "name": { "en": "Digital Sandbox (IDEA)", "ms": "Sandbox Digital (IDEA)" },
+        "description": { "en": "A safe space for agencies and startups to co-create, test and prove new digital solutions before scaling.", "ms": "Ruang selamat untuk agensi dan syarikat pemula mencipta bersama, menguji dan membuktikan penyelesaian digital baharu sebelum diperluas." },
+        "image": "assets/img/consultation.jpg",
+        "year": "",
+        "tags": ["Innovation", "Sandbox"],
+        "link": "https://sandbox.digital.gov.my/"
+      },
+      {
+        "role": { "en": "Project Lead", "ms": "Ketua Projek" },
+        "name": { "en": "MyTRIP", "ms": "MyTRIP" },
+        "description": { "en": "Government Service Digitalisation Project (Fleet Management System): cutting red tape and going paperless, delivered as the MyTRIP app.", "ms": "Projek Pendigitalan Perkhidmatan Kerajaan (Sistem Pengurusan Kenderaan): mengurangkan birokrasi dan tanpa kertas, dilaksanakan melalui aplikasi MyTRIP." },
+        "image": "assets/img/data-dashboard.jpg",
+        "year": "2025",
+        "tags": ["RMK-13", "Paperless", "App"],
+        "link": "https://trip.digital.gov.my/"
+      },
+      {
+        "role": { "en": "Lead", "ms": "Peneraju" },
+        "name": { "en": "GovTech Malaysia", "ms": "GovTech Malaysia" },
+        "description": { "en": "Designed a GovTech ecosystem framework, drawing on GovTech Singapore, OGP and the UK GDS, which became a Cabinet paper.", "ms": "Mereka bentuk kerangka ekosistem GovTech, merujuk GovTech Singapura, OGP dan GDS UK, yang dibawa sebagai Kertas Kabinet." },
+        "image": "assets/img/kl-night.jpg",
+        "year": "2024",
+        "tags": ["Ecosystem", "Cabinet Paper"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Member", "ms": "Ahli" },
+        "name": { "en": "Public Sector Cloud Computing Policy & Guidelines", "ms": "Dasar & Garis Panduan Pengkomputeran Awan Sektor Awam" },
+        "description": { "en": "Policy, guidelines and a Cloud Framework Agreement with CSPs, MSPs and MOF, plus bootcamps and change management across agencies.", "ms": "Dasar, garis panduan dan Perjanjian Rangka Kerja Awan bersama CSP, MSP dan MOF, serta bootcamp dan pengurusan perubahan merentas agensi." },
+        "image": "assets/img/cloud-servers.jpg",
+        "year": "2020–2024",
+        "tags": ["Cloud", "Policy"],
+        "link": "https://mygovcloudcfa.jdn.gov.my/"
+      },
+      {
+        "role": { "en": "Head Secretariat", "ms": "Ketua Urus Setia" },
+        "name": { "en": "MyGOV Integrated Mobile App", "ms": "Aplikasi Mudah Alih Bersepadu MyGOV" },
+        "description": { "en": "Benchmarking, UI/UX and system architecture for the Integrated Government Services Mobile Platform, plus heading the task force secretariat.", "ms": "Penanda aras, UI/UX dan seni bina sistem Platform Mudah Alih Perkhidmatan Kerajaan Bersepadu, serta ketua urus setia pasukan petugas." },
+        "image": "assets/img/mobile-app.jpg",
+        "year": "2024",
+        "tags": ["Mobile", "SuperApp"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Developer", "ms": "Pembangun" },
+        "name": { "en": "GoChat", "ms": "GoChat" },
+        "description": { "en": "An exclusive, secure messaging platform for the public sector, covering strategy, the mobile app and the backend.", "ms": "Platform pesanan eksklusif dan selamat untuk sektor awam, merangkumi strategi, aplikasi mudah alih dan pelayan belakang." },
+        "image": "assets/img/code.jpg",
+        "year": "2020–2024",
+        "tags": ["Secure Messaging", "Mobile"],
+        "link": ""
+      },
+      {
+        "role": { "en": "Lead", "ms": "Ketua" },
+        "name": { "en": "Government Online Services Standard", "ms": "Piawaian Perkhidmatan Dalam Talian Kerajaan" },
+        "description": { "en": "A national standard for online services, informed by the UNDESA E-Government Survey and a working community from SIRIM, MOF, MOH, MIMOS and others.", "ms": "Piawaian nasional perkhidmatan dalam talian berpandukan Kaji Selidik E-Kerajaan UNDESA dan komuniti kerja bersama SIRIM, MOF, KKM, MIMOS dan lain-lain." },
+        "image": "assets/img/digital-standard.jpg",
+        "year": "2016",
+        "tags": ["Standard", "KSN"],
+        "link": ""
+      }
+    ],
+    "responsibilities": [
+      { "en": "Draft Cabinet papers and national policies on AI, quantum, blockchain and GovTech", "ms": "Merangka Kertas Kabinet dan dasar nasional mengenai AI, kuantum, blockchain dan GovTech" },
+      { "en": "Lead R&D, proofs of concept and proofs of delivery for emerging technologies", "ms": "Menerajui R&D, bukti konsep dan bukti penyampaian teknologi baru muncul" },
+      { "en": "Prepare technical specifications and manage tender processes for national platforms", "ms": "Menyediakan spesifikasi teknikal dan mengurus proses tender platform nasional" },
+      { "en": "Assess digital products: the DPIM AI Platform, Protean Blockchain ID, and UPM's PQC paper, among others", "ms": "Menilai produk digital: Platform AI DPIM, Blockchain ID Protean, dan kertas PQC UPM, antara lain" },
+      { "en": "Engage federal & state agencies to drive adoption and change", "ms": "Melibatkan agensi persekutuan & negeri bagi memacu penerimagunaan dan perubahan" },
+      { "en": "Serve as Subject Matter Expert in Big Data and DevOps, and sit on technical tender committees", "ms": "Pakar Bidang (SME) Big Data dan DevOps, serta ahli jawatankuasa teknikal tender" }
+    ]
+  },
+
+  "achievements": [
+    {
+      "year": "2024",
+      "title": { "en": "Excellent Service Award 2025", "ms": "Anugerah Perkhidmatan Cemerlang 2025" },
+      "by": { "en": "National Digital Department", "ms": "Jabatan Digital Negara" },
+      "description": { "en": "Recognised for outstanding contribution in leading national emerging technology initiatives.", "ms": "Diiktiraf atas sumbangan cemerlang dalam menerajui inisiatif teknologi baru muncul peringkat nasional." },
+      "image": "assets/img/award-best.svg"
+    },
+    {
+      "year": "2026",
+      "title": { "en": "KARISMA CCAP Best Participant Award", "ms": "Anugerah Peserta Terbaik KARISMA CCAP" },
+      "by": { "en": "KARISMA – China Company Attachment Programme", "ms": "KARISMA – Program Sangkutan Syarikat China" },
+      "description": { "en": "Top candidate of the cohort for driving change and transformation in the public sector through AI.", "ms": "Calon terbaik kohort atas usaha memacu perubahan dan transformasi dalam sektor awam." },
+      "image": "assets/img/award-platinum.svg"
+    },
+    {
+      "year": "2026",
+      "title": { "en": "MPC Platinum Award", "ms": "Anugerah Platinum MPC" },
+      "by": { "en": "Public sector innovation - MYTRIP", "ms": "Inovasi sektor awam - MYTRIP" },
+      "description": { "en": "Awarded for a high-impact digital innovation that improved government service delivery.", "ms": "Dianugerahkan atas inovasi digital berimpak tinggi yang menambah baik penyampaian perkhidmatan kerajaan." },
+      "image": "assets/img/award-platinum.svg"
+    },
+    {
+      "year": "2022",
+      "title": { "en": "Excellence Service Award (AKCM)", "ms": "Anugerah Khidmat Cemerlang MAMPU (AKCM)" },
+      "by": { "en": "MAMPU, Prime Minister's Department", "ms": "MAMPU, Jabatan Perdana Menteri" },
+      "description": { "en": "Recognised for excellent service at MAMPU, Prime Minister's Department.", "ms": "Diiktiraf atas perkhidmatan cemerlang di MAMPU, Jabatan Perdana Menteri." },
+      "image": "assets/img/award-best.svg"
+    },
+    {
+      "year": "2021",
+      "title": { "en": "Second Runner-up, CHIPTA Hackathon", "ms": "Tempat Ketiga, Hackathon CHIPTA" },
+      "by": { "en": "MAMPU, Prime Minister's Department", "ms": "MAMPU, Jabatan Perdana Menteri" },
+      "description": { "en": "Recognised for Public Sector category hackathon achievement.", "ms": "Diiktiraf atas pencapaian dalam hackathon kategori Sektor Awam" },
+      "image": "assets/img/award-hackathon.svg"
+    },
+    {
+      "year": "2018",
+      "title": { "en": "Winner, Open Data Hackathon", "ms": "Johan, Hackathon Data Terbuka" },
+      "by": { "en": "MAMPU · Smart-Q", "ms": "MAMPU · Smart-Q" },
+      "description": { "en": "Took first place with Smart-Q, a queue solution built on open government data.", "ms": "Johan dengan Smart-Q, penyelesaian giliran berasaskan data terbuka kerajaan." },
+      "image": "assets/img/award-hackathon.svg"
+    }
+  ],
+  "achievementsMore": [
+    { "year": "2020", "text": { "en": "Software Coach, MAMPU × UKM collaboration", "ms": "Jurulatih Perisian, kolaborasi MAMPU × UKM" } },
+    { "year": "2016", "text": { "en": "Recognised as a Software Development Expert by JPA", "ms": "Diiktiraf sebagai Pakar Pembangunan Perisian oleh JPA" } },
+    { "year": "2010", "text": { "en": "2nd place, MOF Innovation Award (MARRIS)", "ms": "Tempat kedua, Anugerah Inovasi MOF (MARRIS)" } },
+    { "year": "2009", "text": { "en": "1st place & 5 stars, Malaysia Government Web Portal Assessment (Treasury portal)", "ms": "Tempat pertama & 5 bintang, Penilaian Portal Web Kerajaan Malaysia (portal Perbendaharaan)" } },
+    { "year": "2009", "text": { "en": "Distinguished Service Award (APC), Ministry of Finance", "ms": "Anugerah Perkhidmatan Cemerlang (APC), Kementerian Kewangan" } }
+  ],
+
+  "contributions": {
+    "image": "assets/img/speaker_wide.jpg",
+    "items": [
+      {
+        "icon": "landmark",
+        "title": { "en": "National Task Forces", "ms": "Pasukan Petugas Nasional" },
+        "description": { "en": "Shaping national direction on AI, blockchain, quantum and GovTech.", "ms": "Membentuk hala tuju nasional dalam AI, blockchain, kuantum dan GovTech." },
+        "points": [
+          { "year": "2025", "en": "Head Secretariat, National AI Office (NAIO) EXCO", "ms": "Ketua Urus Setia, EXCO Pejabat AI Negara (NAIO)" },
+          { "year": "2025", "en": "Member, National Post-Quantum Cryptography Task Force", "ms": "Ahli, Pasukan Petugas Kriptografi Pasca-Kuantum Negara" },
+          { "year": "2025", "en": "Member, GovTech Malaysia Task Force", "ms": "Ahli, Pasukan Petugas GovTech Malaysia" },
+          { "year": "2023", "en": "JKK 2 Member, National Blockchain & AI (NBAIC) Task Force", "ms": "Ahli JKK 2, Pasukan Petugas Blockchain & AI Negara (NBAIC)" },
+          { "year": "2024", "en": "Head Secretariat, MyGOV Task Force", "ms": "Ketua Urus Setia, Pasukan Petugas MyGOV" }
+        ]
+      },
+      {
+        "icon": "search",
+        "title": { "en": "Government Consultation", "ms": "Konsultasi Kerajaan" },
+        "description": { "en": "Independent assessments and advice to agencies and regulators.", "ms": "Penilaian bebas dan nasihat kepada agensi dan pengawal selia." },
+        "points": [
+          { "year": "2025", "en": "Permanent Representative, MQA National Academic Bank Guidelines", "ms": "Wakil Tetap, Garis Panduan Bank Akademik Kebangsaan MQA" },
+          { "year": "2025", "en": "Assessor: DPIM AI Platform, Protean Blockchain ID, UPM PQC paper", "ms": "Penilai: Platform AI DPIM, Blockchain ID Protean, kertas PQC UPM" },
+          { "year": "2024", "en": "Interview Panel, Federal Training Award (HLP), JPA", "ms": "Panel Temu Duga, Hadiah Latihan Persekutuan (HLP), JPA" },
+          { "year": "2023", "en": "Head, Digital Service Standard Programme, JDN", "ms": "Ketua, Program Piawaian Perkhidmatan Digital, JDN" }
+        ]
+      },
+      {
+        "icon": "academic",
+        "title": { "en": "University Expert Panel", "ms": "Panel Pakar Universiti" },
+        "description": { "en": "Helping universities keep programmes relevant to government and industry.", "ms": "Membantu universiti memastikan program relevan dengan kerajaan dan industri." },
+        "points": [
+          { "year": "2023", "en": "Academic Advisor, undergraduate programme (UTM)", "ms": "Penasihat Akademik, program prasiswazah (UTM)" },
+          { "year": "2023", "en": "Academic Advisor, postgraduate programmes (UKM & UTM)", "ms": "Penasihat Akademik, program pascasiswazah (UKM & UTM)" },
+          { "year": "2023", "en": "Industry Panel, UiTM Postgraduate Research Symposium", "ms": "Panel Industri, Simposium Penyelidikan Pascasiswazah UiTM" },
+          { "year": "2019", "en": "Research Assistant, UKM Pakar Runding (Digital Government Framework) & HUKM", "ms": "Pembantu Penyelidik, UKM Pakar Runding (Kerangka Kerajaan Digital) & HUKM" },
+          { "year": "2015", "en": "Tutor & Facilitator, USIM & UPM", "ms": "Tutor & Fasilitator, USIM & UPM" }
+        ]
+      },
+      {
+        "icon": "mic",
+        "title": { "en": "Speaker", "ms": "Penceramah" },
+        "description": { "en": "Sharing GovTech lessons with officers, auditors and state governments.", "ms": "Berkongsi pengalaman GovTech bersama pegawai, juruaudit dan kerajaan negeri." },
+        "points": [
+          { "year": "2024", "en": "Emerging Technology 2024 Symposium (INTAN)", "ms": "Simposium Teknologi Baru Muncul 2024 (INTAN)" },
+          { "year": "2024", "en": "Presenter, Public Service Innovation Conference (INTAN)", "ms": "Pembentang, Persidangan Inovasi Perkhidmatan Awam (INTAN)" },
+          { "year": "2024", "en": "Public Sector Auditor Conference (MOF)", "ms": "Persidangan Juruaudit Sektor Awam (MOF)" },
+          { "year": "2023", "en": "Digital Government Conference (SUK Penang)", "ms": "Persidangan Kerajaan Digital (SUK Pulau Pinang)" },
+          { "year": "2023", "en": "Technology Update Conference: Blockchain (SUK Johor)", "ms": "Persidangan Kemas Kini Teknologi: Blockchain (SUK Johor)" },
+          { "year": "2021", "en": "Public Sector Cloud Computing Initiative (MAMPU)", "ms": "Inisiatif Pengkomputeran Awan Sektor Awam (MAMPU)" },
+          { "year": "2019", "en": "CONFIG: ICT Conference for Government Officers (MAGIC)", "ms": "CONFIG: Persidangan ICT Pegawai Kerajaan (MAGIC)" }
+        ]
+      },
+      {
+        "icon": "users",
+        "title": { "en": "Panelist, Moderator & Judge", "ms": "Ahli Panel, Moderator & Hakim" },
+        "description": { "en": "Discussions on emerging technologies and digital transitions.", "ms": "Perbincangan mengenai teknologi baru muncul dan peralihan digital." },
+        "points": [
+          { "year": "2026", "en": "Jury, Malaysia Year Commercializaton 2025 (MCY 2025)", "ms": "Panel Penilai, Anugerah Tahun Pengkomersialan Malaysia Tahun 2025 (MCY 2025)" },
+          { "year": "2026", "en": "Jury, SIDEC Token-X Final Demo Day 2026", "ms": "Juri, SIDEC Token-X Final Demo Day 2026" },
+          { "year": "2023", "en": "Judge, CHIPTA Hackathon series", "ms": "Hakim, siri Hackathon CHIPTA" },
+          { "year": "2022", "en": "Speaker & Panelist, ICT Security Officer Convention (NACSA)", "ms": "Penceramah & Ahli Panel, Konvensyen Pegawai Keselamatan ICT (NACSA)" },
+          { "year": "2022", "en": "Moderator, Public Sector Data Driven Conference (MAMPU)", "ms": "Moderator, Persidangan Sektor Awam Berpacukan Data (MAMPU)" }
+        ]
+      },
+      {
+        "icon": "heart",
+        "title": { "en": "Community", "ms": "Komuniti" },
+        "description": { "en": "Giving back to the profession and the neighbourhood.", "ms": "Menyumbang kepada profesion dan kejiranan." },
+        "points": [
+          { "year": "2025", "en": "Deputy President, PERJASA (Public Sector System Analyst Association)", "ms": "Timbalan Presiden, PERJASA (Persatuan Penganalisis Sistem Sektor Awam)" },
+          { "year": "2015", "en": "Programming trainer: CMS, OOP, MVC, Java, Laravel, CodeIgniter, Ionic", "ms": "Jurulatih pengaturcaraan: CMS, OOP, MVC, Java, Laravel, CodeIgniter, Ionic" },
+          { "year": "2020", "en": "Chairman, Surau Fathurrahman, Presint 11 Putrajaya", "ms": "Pengerusi, Surau Fathurrahman, Presint 11 Putrajaya" },
+          { "year": "2016", "en": "Secretary, Surau An Najah, Presint 9 Putrajaya", "ms": "Setiausaha, Surau An Najah, Presint 9 Putrajaya" },
+          { "year": "2016", "en": "EXCO, SKPP9(2) Parent-Teacher Association (PIBG)", "ms": "AJK, PIBG SKPP9(2)" }
+        ]
+      }
+    ]
+  },
+
+  "ideas": {
+    "image": "assets/img/library.jpg",
+    "categories": [
+      { "id": "all", "label": { "en": "All", "ms": "Semua" } },
+      { "id": "cabinet", "label": { "en": "Cabinet Papers", "ms": "Kertas Kabinet" } },
+      { "id": "policy", "label": { "en": "Policies & Standards", "ms": "Dasar & Piawaian" } },
+      { "id": "academic", "label": { "en": "Academic", "ms": "Akademik" } },
+      { "id": "book", "label": { "en": "Books & Modules", "ms": "Buku & Modul" } },
+      { "id": "article", "label": { "en": "Articles", "ms": "Artikel" } }
+    ],
+    "items": [
+       { "type": "cabinet", "year": "2025", "status": "progress", "title": { "en": "National Quantum Technology Strategy", "ms": "Strategi Teknologi Kuantum Negara" }, "venue": { "en": "Cabinet Paper (Nota Jemaah Menteri)", "ms": "Kertas Kabinet (Nota Jemaah Menteri)" }, "link": "" },
+      { "type": "cabinet", "year": "2025", "title": { "en": "National Large Language Model Strategy Framework", "ms": "Kerangka Strategi Model Bahasa Besar Kebangsaan" }, "venue": { "en": "Cabinet Paper (Nota Jemaah Menteri)", "ms": "Kertas Kabinet (Nota Jemaah Menteri)" }, "link": "" },
+      { "type": "cabinet", "year": "2024", "title": { "en": "Development of the National Large Language Model", "ms": "Pembangunan Model Bahasa Raya Kebangsaan" }, "venue": { "en": "Cabinet Paper · Cabinet Division, Prime Minister's Department", "ms": "Kertas Jemaah Menteri · Bahagian Kabinet, JPM" }, "link": "" },
+      { "type": "cabinet", "year": "2024", "title": { "en": "Establishment of the National Artificial Intelligence Office (NAIO)", "ms": "Penubuhan Pejabat Kecerdasan Buatan Kebangsaan (NAIO)" }, "venue": { "en": "Cabinet Paper (Memorandum Jemaah Menteri)", "ms": "Kertas Kabinet (Memorandum Jemaah Menteri)" }, "link": "" },
+      { "type": "cabinet", "year": "2024", "title": { "en": "GovTech Malaysia Ecosystem Framework", "ms": "Kerangka Ekosistem GovTech Malaysia" }, "venue": { "en": "Cabinet Paper (Memorandum Jemaah Menteri)", "ms": "Kertas Kabinet (Memorandum Jemaah Menteri)" }, "link": "" },
+      { "type": "policy", "year": "2026", "status": "progress", "title": { "en": "National Quantum Technology Policy", "ms": "Dasar Teknologi Kuantum Negara" }, "venue": { "en": "Ministry of Digital", "ms": "Kementerian Digital" }, "link": "" },
+      { "type": "policy", "year": "2026", "status": "progress", "title": { "en": "National Blockchain Policy", "ms": "Dasar Blockchain Negara" }, "venue": { "en": "Ministry of Digital", "ms": "Kementerian Digital" }, "link": "" },
+      { "type": "policy", "year": "2026", "title": { "en": "National Quantum Technology Strategic Paper", "ms": "Kertas Strategik Teknologi Kuantum Negara" }, "venue": { "en": "Ministry of Digital", "ms": "Kementerian Digital" }, "link": "" },
+      { "type": "policy", "year": "2023", "title": { "en": "Digital Service Design Standard", "ms": "Piawaian Reka Bentuk Perkhidmatan Digital" }, "venue": { "en": "National Digital Department (JDN)", "ms": "Jabatan Digital Negara (JDN)" }, "link": "https://design.digital.gov.my" },
+      { "type": "policy", "year": "2021", "title": { "en": "Public Sector Cloud Computing Policy & Guidelines", "ms": "Dasar & Garis Panduan Pengkomputeran Awan Sektor Awam" }, "venue": { "en": "MAMPU / JDN", "ms": "MAMPU / JDN" }, "link": "" },
+      { "type": "policy", "year": "2021", "title": { "en": "Public Sector Blockchain Strategy, Policy & Guidelines", "ms": "Strategi, Dasar & Garis Panduan Blockchain Sektor Awam" }, "venue": { "en": "MAMPU / JDN", "ms": "MAMPU / JDN" }, "link": "" },
+      { "type": "policy", "year": "2016", "title": { "en": "Government Online Services (GOS) Standard", "ms": "Piawaian Perkhidmatan Dalam Talian Kerajaan (GOS)" }, "venue": { "en": "Office of the Chief Secretary to the Government (KSN)", "ms": "Pejabat Ketua Setiausaha Negara (KSN)" }, "link": "" },
+      { "type": "academic", "year": "2021", "title": { "en": "Integrated E-Government Services Framework through Whole of Government Approach", "ms": "Kerangka Perkhidmatan E-Kerajaan Bersepadu melalui Pendekatan Keseluruhan Kerajaan" }, "venue": { "en": "PhD Thesis, Universiti Kebangsaan Malaysia", "ms": "Tesis PhD, Universiti Kebangsaan Malaysia" }, "link": "" },
+      { "type": "academic", "year": "2025", "title": { "en": "Towards Integrated E-Government Services: Key Contributing Factors from a Whole-of-Government Perspective", "ms": "Kearah Perkhidmatan E-Kerajaan Bersepadu: Faktor Penyumbang Utama menerusi Pendekatan Keseluruhan Kerajaan" }, "venue": { "en": "Journal of Applied Science Engineering Technology and Education", "ms": "Journal of Applied Science Engineering Technology and Education" }, "link": "https://www.researchgate.net/publication/391586254_Towards_Integrated_E-Government_Services_Key_Contributing_Factors_from_a_Whole-of-Government_Perspective" },
+      { "type": "academic", "year": "2020", "title": { "en": "Key Factors for E-Government towards Sustainable Development Goals", "ms": "Key Factors for E-Government towards Sustainable Development Goals" }, "venue": { "en": "International Journal of Advanced Science and Technology (IJAST), 29(6s): 2864–2876", "ms": "International Journal of Advanced Science and Technology (IJAST), 29(6s): 2864–2876" }, "link": "https://www.researchgate.net/publication/341509023_Key_Factors_for_E-Government_towards_Sustainable_Development_Goals" },
+      { "type": "academic", "year": "2018", "title": { "en": "Whole of Government Critical Success Factors towards Integrated E-Government Services: A Preliminary Review", "ms": "Whole of Government Critical Success Factors towards Integrated E-Government Services: A Preliminary Review" }, "venue": { "en": "Jurnal Pengurusan UKM, 53: 73–82", "ms": "Jurnal Pengurusan UKM, 53: 73–82" }, "link": "https://www.researchgate.net/publication/335758341_Whole_of_Government_Critical_Success_Factors_towards_Integrated_E-Government_Services_A_Preliminary_Review" },
+      { "type": "academic", "year": "2017", "title": { "en": "Electronic Government Systems Interoperability Model", "ms": "Electronic Government Systems Interoperability Model" }, "venue": { "en": "Journal of Telecommunication, Electronic and Computer Engineering 9(3-4) · presented at MYSEC 2017", "ms": "Journal of Telecommunication, Electronic and Computer Engineering 9(3-4) · dibentang di MYSEC 2017" }, "link": "https://www.researchgate.net/publication/324277329_Electronic_Government_Systems_Interoperability_Model" },
+      { "type": "academic", "year": "2014", "title": { "en": "E-Government Systems Interoperability Framework", "ms": "Kerangka Saling Kendali Sistem E-Kerajaan" }, "venue": { "en": "Master's Thesis, Universiti Kebangsaan Malaysia", "ms": "Tesis Sarjana, Universiti Kebangsaan Malaysia" }, "link": "" },
+      { "type": "academic", "year": "2013", "title": { "en": "Key Contributing Factors Towards E-Government Systems Interoperability", "ms": "Key Contributing Factors Towards E-Government Systems Interoperability" }, "venue": { "en": "3rd Int. Conference on Research and Innovation in Information Systems (ICRIIS'13)", "ms": "Persidangan Antarabangsa ke-3 Penyelidikan & Inovasi Sistem Maklumat (ICRIIS'13)" }, "link": "https://www.researchgate.net/publication/261084140_Key_contributing_factors_towards_successful_Electronic_Government_systems_interoperability" },
+     { "type": "book", "year": "2026", "title": { "en": "Integrated E-Government Services Framework through Whole of Government Approach", "ms": "Kerangka Perkhidmatan E-Kerajaan Bersepadu melalui Pendekatan Keseluruhan Kerajaan" }, "venue": { "en": "UKM", "ms": "UKM" }, "link": "https://s.shopee.com.my/1qXcYVfgSh?share_channel_code=1" },
+      { "type": "book", "year": "2020", "title": { "en": "Digital Leadership Module: Dimension 6 (Digital Collaboration)", "ms": "Modul Kepimpinan Digital: Dimensi 6 (Kolaborasi Digital)" }, "venue": { "en": "MAMPU", "ms": "MAMPU" }, "link": "" },
+      { "type": "article", "year": "2026", "status": "progress", "title": { "en": "Blockchain for Malaysia's Digital Transformation", "ms": "Blockchain untuk Transformasi Digital Malaysia" }, "venue": { "en": "KD Journal", "ms": "Jurnal KD" }, "link": "" },
+      { "type": "article", "year": "2024", "status": "progress", "title": { "en": "Emerging Technologies Adaptation in Government Digitalization", "ms": "Adaptasi Teknologi Memuncul dalam Pendigitalan Kerajaan" }, "venue": { "en": "KD Journal", "ms": "Jurnal KD" }, "link": "" }
+    ]
+  },
+
+  "ui": {
+    "nav": {
+      "about": { "en": "About", "ms": "Tentang" },
+      "education": { "en": "Education", "ms": "Pendidikan" },
+      "career": { "en": "Career", "ms": "Kerjaya" },
+      "achievements": { "en": "Achievements", "ms": "Pencapaian" },
+      "contributions": { "en": "Contributions", "ms": "Sumbangan" },
+      "ideas": { "en": "Writings", "ms": "Penulisan" },
+      "contact": { "en": "Contact", "ms": "Hubungi" }
+    },
+    "hero": {
+      "ctaPrimary": { "en": "Ask me anything", "ms": "Tanya saya" },
+      "ctaSecondary": { "en": "Save my contact", "ms": "Simpan kenalan" }
+    },
+    "sections": {
+      "about": { "eyebrow": { "en": "About me", "ms": "Tentang saya" }, "title": { "en": "A bit about me", "ms": "Sedikit tentang saya" }, "factsTitle": { "en": "Quick facts", "ms": "Fakta ringkas" }, "expertiseTitle": { "en": "What I'm good at", "ms": "Bidang kepakaran" } },
+      "education": { "eyebrow": { "en": "Education", "ms": "Pendidikan" }, "title": { "en": "From diploma to PhD", "ms": "Dari diploma ke PhD" }, "certTitle": { "en": "Professional certifications", "ms": "Pensijilan profesional" } },
+      "career": { "eyebrow": { "en": "Career & responsibilities", "ms": "Kerjaya & tanggungjawab" }, "title": { "en": "Things I've built and led", "ms": "Apa yang saya bina dan terajui" }, "positionsTitle": { "en": "Career journey", "ms": "Perjalanan kerjaya" }, "respTitle": { "en": "What I do day to day", "ms": "Tugas harian saya" }, "initiativesTitle": { "en": "National initiatives", "ms": "Inisiatif nasional" }, "visit": { "en": "Visit", "ms": "Lawati" } },
+      "achievements": { "eyebrow": { "en": "Achievements", "ms": "Pencapaian" }, "title": { "en": "Recognitions along the way", "ms": "Pengiktirafan sepanjang perjalanan" }, "moreTitle": { "en": "More recognitions", "ms": "Pengiktirafan lain" } },
+      "contributions": { "eyebrow": { "en": "Contributions", "ms": "Sumbangan" }, "title": { "en": "Giving back to the ecosystem", "ms": "Menyumbang kembali kepada ekosistem" } },
+      "ideas": { "eyebrow": { "en": "My ideas", "ms": "Idea saya" }, "title": { "en": "Writings & publications", "ms": "Penulisan & penerbitan" }, "intro": { "en": "Cabinet papers, national policies, academic work and modules. Cabinet papers are restricted, so only titles are shared.", "ms": "Kertas Kabinet, dasar nasional, karya akademik dan modul. Kertas Kabinet adalah terhad, jadi hanya tajuk dikongsi." }, "read": { "en": "Read", "ms": "Baca" }, "restricted": { "en": "Restricted", "ms": "Terhad" }, "progress": { "en": "In progress", "ms": "Dalam proses" } },
+      "contact": { "eyebrow": { "en": "Get in touch", "ms": "Hubungi saya" }, "title": { "en": "Let's talk", "ms": "Jom berbual" }, "intro": { "en": "Speaking invitations, collaborations, advisory, or just curious about GovTech? I'd love to hear from you.", "ms": "Jemputan ceramah, kolaborasi, khidmat nasihat, atau sekadar ingin tahu tentang GovTech? Saya suka mendengar daripada anda." } }
+    },
+    "contact": {
+      "email": { "en": "Official email", "ms": "E-mel rasmi" },
+      "emailPersonal": { "en": "Personal email", "ms": "E-mel peribadi" },
+      "phone": { "en": "Phone", "ms": "Telefon" },
+      "whatsapp": { "en": "WhatsApp", "ms": "WhatsApp" },
+      "office": { "en": "Office", "ms": "Pejabat" },
+      "downloadVcf": { "en": "Download contact (.vcf)", "ms": "Muat turun kenalan (.vcf)" },
+      "downloadQr": { "en": "Save QR", "ms": "Simpan QR" },
+      "scanTitle": { "en": "Scan to save my contact", "ms": "Imbas untuk simpan kenalan saya" },
+      "scanHint": { "en": "Point your phone camera at the code", "ms": "Halakan kamera telefon anda pada kod ini" },
+      "copied": { "en": "Copied!", "ms": "Disalin!" }
+    },
+    "form": {
+      "title": { "en": "Ask me", "ms": "Tanya saya" },
+      "subtitle": { "en": "Your message opens in WhatsApp, ready to send.", "ms": "Mesej anda akan dibuka dalam WhatsApp, sedia untuk dihantar." },
+      "name": { "en": "Your name", "ms": "Nama anda" },
+      "organisation": { "en": "Organisation (optional)", "ms": "Organisasi (pilihan)" },
+      "topic": { "en": "Topic", "ms": "Topik" },
+      "topics": [
+        { "en": "Speaking invitation", "ms": "Jemputan ceramah" },
+        { "en": "Collaboration", "ms": "Kolaborasi" },
+        { "en": "Consultation / advisory", "ms": "Konsultasi / nasihat" },
+        { "en": "Academic / research", "ms": "Akademik / penyelidikan" },
+        { "en": "Media / interview", "ms": "Media / temu bual" },
+        { "en": "Just saying hi", "ms": "Sekadar bertegur sapa" }
+      ],
+      "message": { "en": "Your question or message", "ms": "Soalan atau mesej anda" },
+      "submit": { "en": "Send via WhatsApp", "ms": "Hantar melalui WhatsApp" },
+      "required": { "en": "Please fill in your name and message.", "ms": "Sila isi nama dan mesej anda." },
+      "waLabels": {
+        "name": { "en": "Name", "ms": "Nama" },
+        "organisation": { "en": "Organisation", "ms": "Organisasi" },
+        "topic": { "en": "Topic", "ms": "Topik" }
+      },
+      "waIntro": { "en": "Hi Dr. Hairul! I'm reaching out from your website.", "ms": "Assalamualaikum Dr. Hairul! Saya menghubungi anda melalui laman web anda." }
+    },
+    "footer": {
+      "note": { "en": "Built with ❤ in Malaysia. Design inspired by MyDS.", "ms": "Dibina dengan ❤ di Malaysia. Reka bentuk diinspirasikan oleh MyDS." },
+      "top": { "en": "Back to top", "ms": "Kembali ke atas" }
+    }
+  }
+}
