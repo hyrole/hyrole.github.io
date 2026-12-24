@@ -26,19 +26,6 @@ Open `content/content.json` in any text editor (VS Code or Notepad++ work well).
 - Leave `"link": ""` empty to hide the link button.
 - After editing, check the JSON is valid at https://jsonlint.com (a missing comma is the most common mistake).
 
-### Still to confirm
-
-Content now comes from your CV (Hairul-CV-2025). A few items weren't in the CV:
-
-| What | Where in content.json |
-|---|---|
-| Year and awarding body for the KARISMA CCAP and Platinum awards | `achievements` (year is left empty, so no badge shows) |
-| Digital Sandbox (IDEA) year and details | `career.initiatives` |
-| Two sample articles (marked SAMPLE) | `ideas.items` with `"type": "article"` (delete them if you have none) |
-| Real award ceremony photos (currently graphics) | `achievements[].image` |
-
-Writing items can also take `"status": "progress"` to show an "In progress" badge.
-
 ### Replacing photos
 
 Put your photos into `assets/img/` and update the path in `content.json`:
