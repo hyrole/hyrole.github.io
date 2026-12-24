@@ -16,7 +16,7 @@
     "initials": "TDHAIO",
     "photo": "assets/img/profile.jpg",
     "title": { "en": "Professional Technologist", "ms": "Teknologis Profesional" },
-    "organisation": { "en": "Ministry of Digital Malaysia -- ", "ms": "Kementerian Digital Malaysia" },
+    "organisation": { "en": "Ministry of Digital Malaysia", "ms": "Kementerian Digital Malaysia" },
     "location": { "en": "Putrajaya, Malaysia", "ms": "Putrajaya, Malaysia" },
     "greeting": { "en": "Hi there, I'm", "ms": "Assalamualaikum, saya" },
     "tagline": {
@@ -29,7 +29,7 @@
       { "en": "Blockchain", "ms": "Blockchain" }
     ],
     "stats": [
-      { "value": "20+", "label": { "en": "x Years in public service", "ms": "Tahun dalam perkhidmatan awam" } },
+      { "value": "20+", "label": { "en": "Years in public service", "ms": "Tahun dalam perkhidmatan awam" } },
       { "value": "10+", "label": { "en": "National initiatives led", "ms": "Inisiatif nasional diterajui" } },
       { "value": "15+", "label": { "en": "Task forces & committees", "ms": "Pasukan petugas & jawatankuasa" } },
       { "value": "20+", "label": { "en": "Cabinet papers, policies & publications", "ms": "Kertas Kabinet, dasar & penerbitan" } }
