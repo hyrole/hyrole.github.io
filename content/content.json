@@ -7,6 +7,14 @@
     "defaultLanguage": "en"
   },
 
+  "cv": {
+    "_README": "Settings for the PDF CV at /profile. The CV is rebuilt automatically from this file (profile, contact, about, education, career, achievements, contributions, ideas) whenever you commit a change. Only the items below are CV-specific.",
+    "file": "profile/Hairul-Othman-CV.pdf",
+    "photo": "assets/img/cv-photo.jpg",
+    "siteUrl": "https://hyrole.github.io/",
+    "summary": "Professional Technologist (Ts.) with more than 20 years in Malaysian public-sector digital transformation, from building Ministry of Finance portals in 2005 to leading national policy on artificial intelligence, quantum technology and blockchain at the Ministry of Digital. Holds a PhD and a Master's from UKM on whole-of-government e-service integration and interoperability. Combines policy drafting (Cabinet papers, national policies and standards) with hands-on technical delivery: proofs of concept, technical specifications, tenders and shared platforms used across government."
+  },
+
   "profile": {
     "honorific": "Ts. Dr.",
     "name": "Hairul Othman",

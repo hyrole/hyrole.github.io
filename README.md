@@ -63,3 +63,10 @@ After publishing, set `contact.website` to your site URL so it's included in the
 - "Ask me" form that opens WhatsApp with a pre-filled message to your number
 - Filterable writing list (Cabinet papers, academic, articles, books)
 - Click an award photo to enlarge it
+
+## CV (PDF at /profile)
+
+The CV at https://hyrole.github.io/profile is built automatically from `content/content.json`.
+Edit and commit `content.json` on GitHub; about 2 minutes later the GitHub Action "Build CV PDF"
+updates `profile/Hairul-Othman-CV.pdf`. CV-only settings (summary, photo) are in the `"cv"` section.
+To rebuild by hand: Actions → Build CV PDF → Run workflow.
