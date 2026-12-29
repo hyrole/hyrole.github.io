@@ -190,7 +190,7 @@
     }).join('');
     const S = C.ui.sections.ideas;
     const list = items.filter((x) => ideaFilter === 'all' || x.type === ideaFilter)
-      .sort((a, b) => String(b.year).localeCompare(String(a.year)));
+      ;  // already newest first (sortContent)
     $('#ideaList').innerHTML = list.map((x) => `
       <li class="idea idea--${esc(x.type)}">
         <span class="idea__ico">${icon(x.type)}</span>
@@ -371,12 +371,45 @@
     observeReveal();
   }
 
+  /* ---------- Newest first ----------
+     Lists are shown latest year at the top, whatever order they have in
+     content.json. For a range ("2020–2024") the later year counts and
+     "Present" counts as now. Same year keeps the JSON order; no year goes last. */
+  function yearOf(v) {
+    const s = String((v && typeof v === 'object') ? (v.en ?? '') : (v ?? ''));
+    if (/present|kini|sekarang/i.test(s)) return 9999;
+    const ys = (s.match(/\d{4}/g) || []).map(Number);
+    return ys.length ? Math.max(...ys) : 0;
+  }
+  function newestFirst(arr, get) {
+    if (!Array.isArray(arr)) return arr;
+    return arr.map((x, i) => [x, i])
+      .sort((a, b) => (yearOf(get(b[0])) - yearOf(get(a[0]))) || (a[1] - b[1]))
+      .map((p) => p[0]);
+  }
+  function sortContent() {
+    const yr = (x) => x.year;
+    const certYear = (c) => { const s = String((c && typeof c === 'object') ? (c.en ?? '') : c); const k = s.lastIndexOf(' · '); return k > -1 ? s.slice(k + 3, k + 7) : ''; };
+    if (C.career) {
+      C.career.positions = newestFirst(C.career.positions, (x) => x.period);
+      C.career.initiatives = newestFirst(C.career.initiatives, yr);
+    }
+    if (C.education) {
+      C.education.items = newestFirst(C.education.items, (x) => x.period);
+      C.education.certifications = newestFirst(C.education.certifications, certYear);
+    }
+    C.achievements = newestFirst(C.achievements, yr);
+    C.achievementsMore = newestFirst(C.achievementsMore, yr);
+    if (C.ideas) C.ideas.items = newestFirst(C.ideas.items, yr);
+  }
+
   /* ---------- Boot ---------- */
   async function init() {
     try {
       const res = await fetch(CONTENT_URL, { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
       C = await res.json();
+      sortContent();
     } catch (err) {
       $('#main').innerHTML = `<div class="load-error"><h2>Content could not be loaded</h2>
         <p>Make sure <code>${CONTENT_URL}</code> exists and is valid JSON (check for a missing comma or quote).</p>
