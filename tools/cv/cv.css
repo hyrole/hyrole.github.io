@@ -97,3 +97,5 @@
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
   .pagebreak { break-before: page; }
   .contact .site { color: var(--blue-700); font-weight: 600; }
+  .ylist--2col { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+  .ylist--2col li:nth-last-child(2):nth-child(odd) { border-bottom: 0; }

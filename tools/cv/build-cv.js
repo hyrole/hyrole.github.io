@@ -17,8 +17,16 @@ const SITE = CV.siteUrl || 'https://hyrole.github.io/';
 const t = (v) => (v && typeof v === 'object' && !Array.isArray(v)) ? (v.en ?? '') : (v ?? '');
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const e = (v) => esc(t(v));
-const yearNum = (y) => parseInt(String(y || '').slice(0, 4), 10) || 0;
-const byYearDesc = (a, b) => yearNum(b.year) - yearNum(a.year);
+// Latest year in a value such as "2021", "2020–2024" or "2024 – Present" (Present counts as now).
+const yearNum = (y) => {
+  const s = String(t(y) || '');
+  if (/present|kini|sekarang/i.test(s)) return 9999;
+  const ys = (s.match(/\d{4}/g) || []).map(Number);
+  return ys.length ? Math.max(...ys) : 0;
+};
+// Newest first; items without a year go last; equal years keep their content.json order.
+const newestFirst = (arr, get = (x) => x.year) => (arr || [])
+  .map((x, i) => [x, i]).sort((a, b) => (yearNum(get(b[0])) - yearNum(get(a[0]))) || (a[1] - b[1])).map(p => p[0]);
 
 const P = C.profile || {}, K = C.contact || {}, A = C.about || {}, E = C.education || {},
       R = C.career || {}, I = C.ideas || {}, CO = C.contributions || {};
@@ -58,7 +66,7 @@ const photo = fs.existsSync(photoPath) ? `data:image/jpeg;base64,${fs.readFileSy
 const stats = (P.stats || []).map(s => `<div class="stat"><b>${esc(s.value)}</b><span>${e(s.label)}</span></div>`).join('');
 const expertise = (A.expertise || []).map(x => `<span class="chip">${e(x)}</span>`).join('');
 
-const jobs = (R.positions || []).map((p, i) => {
+const jobs = newestFirst(R.positions, x => x.period).map((p, i) => {
   let per = esc(t(p.period)).replace(/\s*[–-]\s*/, '–');
   if (per.length > 9) per = per.replace('–', '–<br>');
   const resp = i === 0 && (R.responsibilities || []).length
@@ -68,30 +76,30 @@ const jobs = (R.positions || []).map((p, i) => {
     ${t(p.summary) ? `<p>${e(p.summary)}</p>` : ''}${resp}</div></div>`;
 }).join('');
 
-const inits = (R.initiatives || []).map(x => {
+const inits = newestFirst(R.initiatives).map(x => {
   const r = t(x.role);
   return `<div class="init"><div class="init__top"><div class="init__name">${e(x.name)}</div><div class="init__yr">${esc(x.year || '')}</div></div>
     <span class="role${/founder|pengasas/i.test(r) ? ' role--founder' : ''}">${esc(r)}</span>${t(x.description) ? `<p>${e(x.description)}</p>` : ''}</div>`;
 }).join('');
 
-const edu = (E.items || []).map(x => `<div class="edu"><div class="edu__yr">${esc(t(x.period))}</div><div><div class="edu__deg">${e(x.degree)}</div><div class="edu__inst">${e(x.institution)}</div></div>${t(x.note) ? `<div class="edu__note">${e(x.note)}</div>` : ''}</div>`).join('');
+const edu = newestFirst(E.items, x => x.period).map(x => `<div class="edu"><div class="edu__yr">${esc(t(x.period))}</div><div><div class="edu__deg">${e(x.degree)}</div><div class="edu__inst">${e(x.institution)}</div></div>${t(x.note) ? `<div class="edu__note">${e(x.note)}</div>` : ''}</div>`).join('');
 
-const certs = ylist((E.certifications || []).map(c => {
+const certs = ylist(newestFirst((E.certifications || []).map(c => {
   const s = t(c); const k = s.lastIndexOf(' · ');
   const name = k > -1 ? s.slice(0, k) : s, yr = k > -1 ? s.slice(k + 3) : '';
-  return { y: yr.slice(0, 4), title: name, sub: yr.length > 4 ? yr : '' };
-}));
+  return { y: yr.slice(0, 4), title: name, sub: yr.length > 4 ? yr : '', year: yr.slice(0, 4) };
+})));
 
-const awardsAll = [
+const awardsAll0 = [
   ...(C.achievements || []).map(a => ({ year: a.year, title: t(a.title), sub: t(a.by) })),
   ...(C.achievementsMore || []).map(a => ({ year: a.year, title: t(a.text), sub: '' }))
-].sort(byYearDesc).map(a => ({ y: a.year || '', title: a.title, sub: a.sub }));
-const half = Math.ceil(awardsAll.length / 2);
-const awards = `<div class="cols">${ylist(awardsAll.slice(0, half))}${ylist(awardsAll.slice(half))}</div>`;
+];
+const awardsAll = newestFirst(awardsAll0).map(a => ({ y: a.year || '', title: a.title, sub: a.sub }));
+const awards = ylist(awardsAll).replace('<ul class="ylist">', '<ul class="ylist ylist--2col">');
 
 const catLabel = Object.fromEntries((I.categories || []).map(c => [c.id, t(c.label)]));
 const pubGroup = (type) => {
-  const items = (I.items || []).filter(x => x.type === type);
+  const items = newestFirst((I.items || []).filter(x => x.type === type));
   if (!items.length) return '';
   return `<div class="pubgroup"><div class="pubhead">${esc(catLabel[type] || type)}</div>${ylist(items.map(x => ({ y: x.year || '', title: t(x.title), sub: t(x.venue), tag: x.status === 'progress' })))}</div>`;
 };
@@ -119,7 +127,7 @@ ${expertise ? `<section class="keep"><h2>Core expertise</h2><div class="chips">$
 ${jobs ? `<section><h2>Career</h2><div class="career">${jobs}</div></section>` : ''}
 ${inits ? `<section><h2>Key national initiatives</h2><div class="grid2">${inits}</div></section>` : ''}
 <div class="cols"><section><h2>Education</h2>${edu}</section><section><h2>Certifications</h2>${certs}</section></div>
-${awardsAll.length ? `<section class="keep"><h2>Awards &amp; recognition</h2>${awards}</section>` : ''}
+${awardsAll.length ? `<section><h2>Awards &amp; recognition</h2>${awards}</section>` : ''}
 ${(I.items || []).length ? `<section><h2>Publications &amp; policy papers</h2>${pubs}</section>` : ''}
 ${contribItems.length ? `<section><h2>Contributions</h2>${contrib}</section>` : ''}
 ${tech ? `<section class="keep"><h2>Technical skills &amp; languages</h2><div class="chips">${tech}</div></section>` : ''}
