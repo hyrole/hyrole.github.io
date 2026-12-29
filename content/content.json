@@ -183,7 +183,7 @@
         "name": { "en": "National Quantum Technology Policy", "ms": "Dasar Teknologi Kuantum Negara" },
         "description": { "en": "R&D on quantum services (Quantum-as-a-Service and on-premise models) leading to the national quantum policy paper.", "ms": "Penyelidikan & pembangunan perkhidmatan kuantum (Quantum-as-a-Service dan model on-premise) yang membawa kepada kertas dasar kuantum negara." },
         "image": "assets/img/quantum.jpg",
-        "year": "2025",
+        "year": "2026",
         "tags": ["Policy", "Quantum", "QaaS"],
         "link": ""
       },
